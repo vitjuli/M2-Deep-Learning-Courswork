@@ -44,7 +44,6 @@ Implementation of a RealNVP-style normalising flow trained on the two moons data
 ## Setup
 
 ```bash
-cd m2_dl_for_dis
 python -m venv venv
 source venv/bin/activate
 pip install .
